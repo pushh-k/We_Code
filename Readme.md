@@ -89,3 +89,44 @@ Note: The application does not use a database. All state is temporary and stored
 - Docker and Docker Compose  
 - Jest and React Testing Library  
 - PM2 for process management  
+
+
+### Day 1 – Project Setup & UI Foundation
+
+- Initialized React app and backend with Express  
+- Set up folder structure (frontend + backend separation)  
+- Created basic landing page UI  
+- Added routing for Home and Editor pages  
+- Installed core dependencies (Socket.IO, CodeMirror, Recoil)  
+
+---
+
+### Day 2 – Backend & Socket Setup
+
+- Created Express server  
+- Integrated Socket.IO for real-time communication  
+- Designed room-based architecture  
+- Implemented user join/leave events  
+- Established socket connection between client and server  
+
+---
+
+### Day 3 – Real-Time Code Editor
+
+- Integrated CodeMirror editor  
+- Implemented live code synchronization  
+- Added emit/listen events for code changes  
+- Fixed infinite update loops using controlled state updates  
+- Enabled multi-user real-time editing  
+
+---
+
+### Day 4 – Room System & User Presence
+
+- Implemented UUID-based room creation  
+- Built join room functionality  
+- Added live user list in each room  
+- Displayed join/leave notifications  
+- Improved socket room management logic  
+
+### WORK IN PROGRESS
