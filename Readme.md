@@ -146,4 +146,11 @@ Note: The application does not use a database. All state is temporary and stored
 - Stored user preferences using localStorage for persistence  
 - Improved UI responsiveness and overall editor behavior  
 
-### Work still under progress
+### Day 7 – Testing, Debugging & Deployment
+- Fixed socket synchronization bugs
+- Improved connection handling and error states
+- Dockerized the application
+- Tested multi-user collaboration flow
+- Final UI polish and performance improvements
+
+Deployment Link: https://wecode-pushkar.onrender.com/
