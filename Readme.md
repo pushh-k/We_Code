@@ -129,4 +129,21 @@ Note: The application does not use a database. All state is temporary and stored
 - Displayed join/leave notifications  
 - Improved socket room management logic  
 
-### WORK IN PROGRESS
+### Day 5 – File Handling System
+
+- Added file upload feature  
+- Implemented file preview before importing  
+- Enabled append and replace options for file content in the editor  
+- Handled large file inputs safely within editor state  
+
+---
+
+### Day 6 – Enhancements & UX Improvements
+
+- Added language switching support for the editor  
+- Implemented theme customization (light and dark mode)  
+- Integrated Recoil for global state management  
+- Stored user preferences using localStorage for persistence  
+- Improved UI responsiveness and overall editor behavior  
+
+### Work still under progress
